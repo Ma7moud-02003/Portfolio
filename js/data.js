@@ -86,11 +86,11 @@ export const projects = [
     challenges:
       'The payment flow was the real design problem. There is no card gateway: a student transfers money to the teacher\'s wallet or bank account, uploads a photo of the receipt, and waits for a decision. So a subscription had to behave like a small state machine — pending, approved, rejected — with the receipt as evidence, and the teacher needed a review screen that shows every transfer with enough context to decide quickly. On the API that meant role guards strict enough that a teacher can only ever see their own transfers. The second challenge was keeping one Angular app readable across four roles and 77 routes: one folder per role, one service per domain area, shared components in a single place.',
     images: [
+      './images/work/MoCourse/courses.webp',
+      './images/work/MoCourse/course-detail.webp',
       './images/work/MoCourse/course-builder.webp',
       './images/work/MoCourse/question-bank.webp',
       './images/work/MoCourse/login.webp',
-      './images/work/MoCourse/register.webp',
-      './images/work/MoCourse/about.webp',
     ],
     github: 'https://github.com/Ma7moud-02003/MoCourse',
     githubFrontend: 'https://github.com/Ma7moud-02003/MoCourse-Frontend',

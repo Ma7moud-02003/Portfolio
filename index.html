@@ -52,7 +52,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/tailwind.css" />
   <link rel="stylesheet" href="./css/style.css" />
 </head>
 
@@ -134,7 +134,7 @@
             </div>
 
             <div class="space-y-4">
-              <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight font-display">
+              <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-slate-900 leading-tight font-display">
                 <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-600">Full Stack</span> Developer
               </h1>
               <p class="text-xl md:text-2xl text-slate-600 font-light">
@@ -143,7 +143,7 @@
             </div>
 
             <p class="max-w-xl mx-auto md:mx-0 text-slate-600 leading-relaxed text-lg">
-              <span class="text-white font-semibold">Mahmoud Amr</span> builds complete web applications —
+              <span class="text-slate-900 font-semibold">Mahmoud Amr</span> builds complete web applications —
               <span class="text-red-600">Angular</span> on the front end,
               <span class="text-red-600">NestJS & PostgreSQL</span> on the back end —
               with a focus on clean architecture and real user experience.
@@ -163,7 +163,7 @@
               </div>
               <div class="h-10 w-[1px] bg-white/10 hidden sm:block"></div>
               <div class="text-left">
-                <p class="text-white font-bold text-xl leading-none">Math & CS, Class of 2026</p>
+                <p class="text-slate-900 font-bold text-xl leading-none">Math & CS, Class of 2026</p>
                 <p class="text-slate-500 text-sm italic">Menoufia University · DEPI Front-End Intern</p>
               </div>
             </div>
@@ -207,14 +207,14 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
 
           <div class="space-y-8">
-            <h2 class="text-4xl md:text-5xl font-extrabold text-white leading-tight font-display">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight font-display">
               Engineering Depth & <br />
               <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-600">Architecture</span>
             </h2>
 
             <div class="text-slate-600 text-lg leading-relaxed space-y-6">
               <p>
-                I'm a <span class="text-white font-semibold">Full Stack Developer</span> who builds complete
+                I'm a <span class="text-slate-900 font-semibold">Full Stack Developer</span> who builds complete
                 products — Angular front ends backed by NestJS APIs — and believes a great app should feel
                 simple and fast for the person using it.
               </p>
@@ -243,7 +243,7 @@
                 <div class="p-2 bg-red-600/10 rounded-lg">
                   <i class="fa-solid fa-layer-group text-red-600 text-xl" aria-hidden="true"></i>
                 </div>
-                <h3 class="text-xl font-bold text-white tracking-tight">Technical Focus Areas</h3>
+                <h3 class="text-xl font-bold text-slate-900 tracking-tight">Technical Focus Areas</h3>
               </div>
 
               <div class="space-y-8">
@@ -393,28 +393,28 @@
             </div>
 
             <figure class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
-              <img src="./images/work/MoCourse/course-builder.webp" alt="MoCourse teacher course builder: basics step with course name, grade and category fields, and a live preview panel" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-auto" />
-              <figcaption class="p-5 text-slate-600 text-sm leading-relaxed border-t border-slate-200 bg-slate-50">The teacher's course builder: basics first, then lessons, then publish — with a live preview of the student card beside the form.</figcaption>
+              <img src="./images/work/MoCourse/courses.webp" alt="MoCourse course catalogue for a signed-in student: subject and grade filters, teacher shortcuts and course cards with prices" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-auto" />
+              <figcaption class="p-5 text-slate-600 text-sm leading-relaxed border-t border-slate-200 bg-slate-50">What a student sees: every course by subject and grade, the price on the card, and a free lesson to try before paying.</figcaption>
             </figure>
           </aside>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
           <figure class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
-            <img src="./images/work/MoCourse/question-bank.webp" alt="MoCourse question bank page with filters for grade, difficulty, course and lesson" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-auto" />
-            <figcaption class="p-5 text-slate-600 text-sm leading-relaxed border-t border-slate-200 bg-slate-50">Question bank: write a question once, reuse it in any exam, filter by grade, difficulty, course and lesson.</figcaption>
+            <img src="./images/work/MoCourse/course-detail.webp" alt="MoCourse course page showing the price, unit list, lesson list and the free first lesson" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-auto" />
+            <figcaption class="p-5 text-slate-600 text-sm leading-relaxed border-t border-slate-200 bg-slate-50">The course page a student lands on: units, lessons, one free lesson to try, and the price per unit.</figcaption>
           </figure>
           <figure class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
             <img src="./images/work/MoCourse/login.webp" alt="MoCourse sign-in screen with phone number and password fields" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-auto" />
             <figcaption class="p-5 text-slate-600 text-sm leading-relaxed border-t border-slate-200 bg-slate-50">Sign-in with a phone number — students type a number, teachers and admins an email address.</figcaption>
           </figure>
           <figure class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
-            <img src="./images/work/MoCourse/register.webp" alt="MoCourse student sign-up, step one of two, collecting the four-part Arabic name" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-auto" />
-            <figcaption class="p-5 text-slate-600 text-sm leading-relaxed border-t border-slate-200 bg-slate-50">Student sign-up, step one of two. Every field and error message is in Egyptian Arabic.</figcaption>
+            <img src="./images/work/MoCourse/course-builder.webp" alt="MoCourse teacher course builder: basics step with course name, grade and category fields, and a live preview panel" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-auto" />
+            <figcaption class="p-5 text-slate-600 text-sm leading-relaxed border-t border-slate-200 bg-slate-50">The teacher's side of the same course: basics first, then lessons, then publish — with a live preview of the student card beside the form.</figcaption>
           </figure>
           <figure class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
-            <img src="./images/work/MoCourse/about.webp" alt="MoCourse about page explaining who the platform is for and what it includes" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-auto" />
-            <figcaption class="p-5 text-slate-600 text-sm leading-relaxed border-t border-slate-200 bg-slate-50">The public about page explains the whole flow — who it is for, what is inside, and how payment works — before anyone signs up.</figcaption>
+            <img src="./images/work/MoCourse/question-bank.webp" alt="MoCourse question bank page with filters for grade, difficulty, course and lesson" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-auto" />
+            <figcaption class="p-5 text-slate-600 text-sm leading-relaxed border-t border-slate-200 bg-slate-50">Question bank: write a question once, reuse it in any exam, filter by grade, difficulty, course and lesson.</figcaption>
           </figure>
         </div>
 
@@ -432,7 +432,7 @@
             <div class="inline-block bg-red-600/10 border border-red-600/20 text-red-600 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">
               Academic & Professional Journey
             </div>
-            <h2 class="text-5xl md:text-6xl font-black text-white leading-tight font-display">
+            <h2 class="text-5xl md:text-6xl font-black text-slate-900 leading-tight font-display">
               Education & <span class="text-red-600">Experience</span>
             </h2>
             <p class="text-slate-600 text-lg max-w-md">
@@ -462,7 +462,7 @@
                   </div>
                   <div>
                     <p class="text-slate-600 text-xs uppercase font-bold tracking-tighter">Academic Status</p>
-                    <p class="text-white font-bold text-xl">GPA 3.0 <span class="text-red-600 text-sm">/ 4.0</span></p>
+                    <p class="text-slate-900 font-bold text-xl">GPA 3.0 <span class="text-red-600 text-sm">/ 4.0</span></p>
                   </div>
                 </div>
               </div>
@@ -481,12 +481,12 @@
               </div>
 
               <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-10 h-10 bg-white border-4 border-red-600 rounded-full z-10 flex items-center justify-center" aria-hidden="true">
-                <i class="fa-solid fa-graduation-cap text-white text-xs"></i>
+                <i class="fa-solid fa-graduation-cap text-red-600 text-xs"></i>
               </div>
 
               <div class="md:w-5/12 bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:border-red-600/50 transition-colors">
                 <div class="flex justify-between items-start mb-4">
-                  <h3 class="text-xl font-bold text-white leading-tight">Bachelor's Degree in Math & Computer Science</h3>
+                  <h3 class="text-xl font-bold text-slate-900 leading-tight">Bachelor's Degree in Math & Computer Science</h3>
                   <span class="md:hidden text-red-600 font-bold text-xs">2022 — 2026</span>
                 </div>
                 <p class="text-red-600 font-semibold mb-4">Faculty of Science, Menoufia University</p>
@@ -505,12 +505,12 @@
               </div>
 
               <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-10 h-10 bg-white border-4 border-red-600 rounded-full z-10 flex items-center justify-center" aria-hidden="true">
-                <i class="fa-solid fa-briefcase text-white text-xs"></i>
+                <i class="fa-solid fa-briefcase text-red-600 text-xs"></i>
               </div>
 
               <div class="md:w-5/12 bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:border-red-600/50 transition-colors">
                 <div class="flex justify-between items-start mb-4">
-                  <h3 class="text-xl font-bold text-white">Front-End Development Intern</h3>
+                  <h3 class="text-xl font-bold text-slate-900">Front-End Development Intern</h3>
                   <span class="md:hidden text-red-600 font-bold text-xs">DEPI Round 4</span>
                 </div>
                 <p class="text-slate-700 font-medium mb-4 italic text-sm">Digital Egypt Pioneers Initiative (DEPI) – MCIT</p>
@@ -530,12 +530,12 @@
               </div>
 
               <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-10 h-10 bg-white border-4 border-red-600 rounded-full z-10 flex items-center justify-center" aria-hidden="true">
-                <i class="fa-solid fa-book-open text-white text-xs"></i>
+                <i class="fa-solid fa-book-open text-red-600 text-xs"></i>
               </div>
 
               <div class="md:w-5/12 bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:border-red-600/50 transition-colors">
                 <div class="flex justify-between items-center mb-6">
-                  <h3 class="text-xl font-bold text-white">Self-Directed Backend Study</h3>
+                  <h3 class="text-xl font-bold text-slate-900">Self-Directed Backend Study</h3>
                   <span class="bg-red-600/20 text-red-600 text-[10px] px-2 py-1 rounded-md font-black uppercase tracking-widest">Self-Learning</span>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
@@ -569,7 +569,7 @@
             <p class="uppercase tracking-widest text-sm">Skills</p>
             <div class="h-[2px] w-12 bg-red-600" aria-hidden="true"></div>
           </div>
-          <h2 id="skills-heading" class="text-4xl font-black text-white font-display">Core Competencies</h2>
+          <h2 id="skills-heading" class="text-4xl font-black text-slate-900 font-display">Core Competencies</h2>
           <p class="text-slate-600 mt-3 max-w-xl mx-auto">Organized by where each technology sits in the stack.</p>
         </div>
 
@@ -582,7 +582,7 @@
     <!-- PROJECTS (rendered by js/ui.js renderProjects()) -->
     <section class="py-20 bg-slate-50 px-6" id="projects" aria-labelledby="projects-heading">
       <div class="max-w-7xl mx-auto">
-        <h2 id="projects-heading" class="text-4xl font-black text-white mb-3 text-center font-display">Featured Projects</h2>
+        <h2 id="projects-heading" class="text-4xl font-black text-slate-900 mb-3 text-center font-display">Featured Projects</h2>
         <p class="text-slate-600 text-center max-w-xl mx-auto mb-12">Products I designed and built end to end — most of them with an API I wrote behind them.</p>
 
         <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -594,7 +594,7 @@
     <!-- Project details overlay -->
     <div id="project-details-page" class="fixed top-20 inset-0 z-[100] bg-white hidden overflow-y-auto animate-fade-in" role="dialog" aria-modal="true" aria-labelledby="project-title">
       <button id="close-project-btn" type="button" aria-label="Close project details"
-        class="fixed top-40 left-6 z-[110] bg-white/10 hover:bg-red-600 text-white px-3 py-2 rounded-full transition-all shadow-xl">
+        class="fixed top-40 left-6 z-[110] bg-slate-100 hover:bg-red-600 text-slate-900 hover:text-white px-3 py-2 rounded-full transition-all shadow-xl">
         <i class="fa-solid fa-xmark text-2xl" aria-hidden="true"></i>
       </button>
 
@@ -617,7 +617,7 @@
 
           <div class="lg:col-span-5 lg:sticky lg:top-24 space-y-8">
             <div>
-              <h1 id="project-title" class="text-4xl md:text-5xl font-black text-white mb-2 tracking-tighter font-display"></h1>
+              <h1 id="project-title" class="text-4xl md:text-5xl font-black text-slate-900 mb-2 tracking-tighter font-display"></h1>
               <p id="project-role" class="text-slate-600 text-sm mb-4"></p>
               <div id="project-skills" class="flex flex-wrap gap-2"></div>
             </div>
@@ -638,11 +638,11 @@
                 <i class="fa-solid fa-rocket" aria-hidden="true"></i> Live Demo
               </a>
               <a id="project-github" href="#" target="_blank" rel="noopener noreferrer"
-                class="flex-1 bg-slate-50 hover:bg-slate-100 text-white text-center py-4 rounded-2xl font-bold border border-slate-200 transition-all active:scale-95 flex items-center justify-center gap-2">
+                class="flex-1 bg-slate-50 hover:bg-slate-100 text-slate-900 text-center py-4 rounded-2xl font-bold border border-slate-200 transition-all active:scale-95 flex items-center justify-center gap-2">
                 <i class="fa-brands fa-github text-xl" aria-hidden="true"></i> GitHub Repo
               </a>
               <a id="project-frontend" href="#" target="_blank" rel="noopener noreferrer" style="display:none"
-                class="flex-1 bg-slate-50 hover:bg-slate-100 text-white text-center py-4 rounded-2xl font-bold border border-slate-200 transition-all active:scale-95 flex items-center justify-center gap-2">
+                class="flex-1 bg-slate-50 hover:bg-slate-100 text-slate-900 text-center py-4 rounded-2xl font-bold border border-slate-200 transition-all active:scale-95 flex items-center justify-center gap-2">
                 <i class="fa-brands fa-github text-xl" aria-hidden="true"></i> Frontend Repo
               </a>
             </div>
@@ -658,7 +658,7 @@
 
     <!-- Fullscreen image modal -->
     <div id="fullscreen-modal" class="fixed inset-0 z-[120] bg-white/95 hidden flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Fullscreen screenshot">
-      <button id="close-fullscreen-btn" type="button" aria-label="Close fullscreen image" class="absolute top-10 right-10 text-white text-4xl hover:text-red-500">&times;</button>
+      <button id="close-fullscreen-btn" type="button" aria-label="Close fullscreen image" class="absolute top-10 right-10 text-slate-900 text-4xl hover:text-red-500">&times;</button>
       <img id="modal-img" src="" alt="" class="max-w-full max-h-full rounded-lg shadow-2xl transition-transform duration-300" />
     </div>
 
@@ -695,14 +695,14 @@
 
   <footer class="bg-slate-50 border-t border-slate-200 pt-20 pb-10" id="footer">
     <div class="max-w-7xl mx-auto px-6">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-16 mb-16">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-16 mb-16">
 
         <div class="space-y-6">
           <div class="flex items-center gap-3">
             <div class="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center">
               <i class="fa-solid fa-code text-white" aria-hidden="true"></i>
             </div>
-            <h2 class="text-2xl font-bold text-white tracking-tighter font-display">Mahmoud Amr</h2>
+            <h2 class="text-2xl font-bold text-slate-900 tracking-tighter font-display">Mahmoud Amr</h2>
           </div>
           <p class="text-slate-600 leading-relaxed">
             Full Stack Developer specializing in Angular and NestJS, focused on building clean,
@@ -721,7 +721,7 @@
         </div>
 
         <nav aria-label="Footer">
-          <h3 class="text-white font-bold text-lg mb-8 relative inline-block">
+          <h3 class="text-slate-900 font-bold text-lg mb-8 relative inline-block">
             Quick Links
             <span class="absolute -bottom-2 left-0 w-8 h-1 bg-red-600 rounded-full" aria-hidden="true"></span>
           </h3>
@@ -734,7 +734,7 @@
         </nav>
 
         <div>
-          <h3 class="text-white font-bold text-lg mb-8 relative inline-block">
+          <h3 class="text-slate-900 font-bold text-lg mb-8 relative inline-block">
             Contact Details
             <span class="absolute -bottom-2 left-0 w-8 h-1 bg-red-600 rounded-full" aria-hidden="true"></span>
           </h3>
@@ -742,21 +742,21 @@
             <div class="flex items-start gap-4">
               <i class="fa-solid fa-envelope text-red-600 mt-1" aria-hidden="true"></i>
               <div>
-                <p class="text-white text-sm font-semibold">Email Me</p>
-                <a href="mailto:mahmoudamr2752003@gmail.com" class="text-slate-600 text-sm hover:text-slate-900 transition-colors">mahmoudamr2752003@gmail.com</a>
+                <p class="text-slate-900 text-sm font-semibold">Email Me</p>
+                <a href="mailto:mahmoudamr2752003@gmail.com" class="text-slate-600 text-sm hover:text-slate-900 transition-colors break-all">mahmoudamr2752003@gmail.com</a>
               </div>
             </div>
             <div class="flex items-start gap-4">
               <i class="fa-brands fa-whatsapp text-green-500 mt-1" aria-hidden="true"></i>
               <div>
-                <p class="text-white text-sm font-semibold">WhatsApp</p>
+                <p class="text-slate-900 text-sm font-semibold">WhatsApp</p>
                 <a href="https://wa.me/201094663471" target="_blank" rel="noopener noreferrer" class="text-slate-600 text-sm hover:text-slate-900 transition-colors">01094663471</a>
               </div>
             </div>
             <div class="flex items-start gap-4">
               <i class="fa-solid fa-location-dot text-red-600 mt-1" aria-hidden="true"></i>
               <div>
-                <p class="text-white text-sm font-semibold">Location</p>
+                <p class="text-slate-900 text-sm font-semibold">Location</p>
                 <p class="text-slate-600 text-sm">Menoufia, Egypt</p>
               </div>
             </div>
@@ -766,10 +766,10 @@
 
       <div class="border-t border-slate-200 pt-10 flex flex-col md:flex-row justify-between items-center gap-6">
         <p class="text-slate-600 text-sm text-center md:text-left">
-          © 2026 <span class="text-white font-bold tracking-tighter">Mahmoud Amr</span>. All rights reserved.
+          © 2026 <span class="text-slate-900 font-bold tracking-tighter">Mahmoud Amr</span>. All rights reserved.
         </p>
         <div class="flex items-center gap-2 text-slate-600 text-xs">
-          Built with <i class="fa-solid fa-heart text-red-600 animate-pulse" aria-hidden="true"></i> and <span class="text-white underline">Tailwind CSS</span>
+          Built with <i class="fa-solid fa-heart text-red-600 animate-pulse" aria-hidden="true"></i> and <span class="text-slate-900 underline">Tailwind CSS</span>
         </div>
       </div>
     </div>

@@ -28,7 +28,8 @@ Any static server works equally well, e.g. `npx serve .` or the VS Code
 | File | What it holds |
 | --- | --- |
 | `index.html` | All page markup, including the MoCourse case-study section |
-| `css/style.css` | Hand-written styles (no Tailwind at runtime) |
+| `src/tailwind.css` | The Tailwind entry file. `css/tailwind.css` is built from it — do not edit that file by hand |
+| `css/style.css` | The theme: design tokens, type, depth, components |
 | `js/data.js` | The project list. Add or edit a project here, not in the HTML |
 | `js/ui.js` | Renders the project grid, the featured card and the detail overlay |
 | `js/main.js` | Navigation, mobile menu, scroll effects, contact form |
@@ -44,6 +45,20 @@ GitHub button is left out.
 The featured project (MoCourse, an Arabic-language e-learning platform) has a
 dedicated section with id `mocourse`, reachable from the nav, the featured card
 and the project overlay. Its screenshots live in `images/work/MoCourse/` as WebP.
+
+## CSS build
+
+Tailwind is compiled ahead of time into `css/tailwind.css`, which the page loads
+as a normal stylesheet. Nothing compiles in the browser.
+
+```bash
+npm install
+npm run build:css     # or: npm run watch:css while editing
+```
+
+Run `npm run build:css` after changing any class in `index.html` or `js/`, or
+the new utility will not exist in the built file. Commit the rebuilt
+`css/tailwind.css` along with the markup.
 
 ## Images
 
