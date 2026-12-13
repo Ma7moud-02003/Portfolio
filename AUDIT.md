@@ -26,7 +26,7 @@ larger scaffolding project — happy to start that whenever you want it.
 
 | Issue | Severity | Fix applied |
 |---|---|---|
-| Admin password (`Mahmoud2003`) exposed in a project title string, rendered into the public DOM | **Critical — security/privacy** | Removed entirely from `data.js` |
+| An admin password left in plain text inside a project title string in `data.js`, so it rendered into the public DOM | **Critical — security/privacy** | Removed entirely from `data.js`; the value is deliberately not repeated in this file |
 | Inconsistent self-presentation: "Front-End Developer" in hero/about/footer vs. file named for "Full Stack" ambitions | High — recruiter confusion | Unified to "Full Stack Developer" across hero, about, footer, meta tags, structured data |
 | Fabricated-looking stats: "3+ Years Experience" / "15+ Projects Completed" next to a 2022–2026 in-progress degree and 3 visible projects | High — ATS/recruiter credibility risk | Replaced with truthful framing ("Math & CS, Class of 2026 · DEPI Intern") |
 | Placeholder/fake contact email (`contact@portfolio.edu`) in the Education section | Medium | Replaced with the real address used in the footer |

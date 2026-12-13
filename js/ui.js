@@ -46,50 +46,91 @@ export function renderSkills() {
     .join('');
 }
 
-/** Renders the Featured Projects grid. */
+const stackChips = (stack, limit) =>
+  stack
+    .slice(0, limit)
+    .map((s) => `<span class="text-[10px] bg-white border border-slate-200 text-slate-600 px-2 py-1 rounded-md uppercase tracking-wide">${s}</span>`)
+    .join('');
+
+/** Renders the Featured Projects grid. The featured project gets a full-width card. */
 export function renderProjects() {
   const grid = document.getElementById('projects-grid');
   if (!grid) return;
 
   grid.innerHTML = projects
-    .map(
-      (project) => `
-      <article class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:border-red-600/50 transition-all duration-500 focus-within:border-red-600/50">
-        <button
-          type="button"
-          class="block w-full text-left cursor-pointer"
+    .map((project) => {
+      const langAttr = project.lang ? ` lang="${project.lang}" dir="rtl"` : '';
+      const card = `
+      <a
+        href="#project-${project.id}"
+        class="group block bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:border-red-600/50 transition-all duration-500 focus-within:border-red-600/50"
+        data-project-id="${project.id}"
+        aria-haspopup="dialog"
+        aria-label="View details for ${project.title}"
+      >
+        <div class="relative overflow-hidden aspect-video">
+          <img
+            src="${project.images[0]}"
+            alt="Screenshot of ${project.title}"
+            loading="lazy"
+            decoding="async"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+          />
+          <div class="absolute inset-0 bg-red-600/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+            <span class="bg-white text-black px-6 py-2 rounded-full font-bold shadow-xl">View Project</span>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-slate-900 mb-2"${langAttr}>${project.title}</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-2"${langAttr}>${project.summary}</p>
+          <div class="flex flex-wrap gap-2">${stackChips(project.stack, 4)}</div>
+        </div>
+      </a>`;
+
+      if (!project.featured) {
+        return card;
+      }
+
+      // Featured project: full-width card, image beside the text.
+      return `
+      <article class="md:col-span-2 lg:col-span-3 bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:border-red-600/50 transition-all duration-500 focus-within:border-red-600/50 group">
+        <a
+          href="#project-${project.id}"
+          class="flex flex-col lg:flex-row"
           data-project-id="${project.id}"
           aria-haspopup="dialog"
           aria-label="View details for ${project.title}"
         >
-          <div class="relative overflow-hidden aspect-video">
+          <div class="relative overflow-hidden lg:w-3/5 aspect-video">
             <img
               src="${project.images[0]}"
               alt="Screenshot of ${project.title}"
               loading="lazy"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+              decoding="async"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
-            <div class="absolute inset-0 bg-red-600/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-              <span class="bg-white text-black px-6 py-2 rounded-full font-bold shadow-xl">View Project</span>
-            </div>
+            <span class="absolute top-4 left-4 bg-red-600 text-white text-[10px] font-black uppercase tracking-widest px-3 py-1.5 rounded-full shadow-lg">Case Study</span>
           </div>
-          <div class="p-6">
-            <h3 class="text-xl font-bold text-slate-900 mb-2">${project.title}</h3>
-            <p class="text-slate-600 text-sm leading-relaxed mb-4 line-clamp-2">${project.summary}</p>
-            <div class="flex flex-wrap gap-2">
-              ${project.stack
-                .slice(0, 4)
-                .map((s) => `<span class="text-[10px] bg-white border border-slate-200 text-slate-600 px-2 py-1 rounded-md uppercase tracking-wide">${s}</span>`)
-                .join('')}
-            </div>
+          <div class="p-6 sm:p-10 lg:w-2/5 flex flex-col justify-center">
+            <p class="text-red-600 text-xs font-black uppercase tracking-widest mb-3">Featured Project</p>
+            <h3 class="text-2xl sm:text-3xl font-black text-slate-900 mb-3 leading-tight font-display"${langAttr}>${project.title}</h3>
+            <p class="text-slate-600 leading-relaxed mb-6"${langAttr}>${project.summary}</p>
+            <div class="flex flex-wrap gap-2 mb-6">${stackChips(project.stack, 6)}</div>
+            <span class="inline-flex items-center gap-2 text-red-600 font-bold text-sm">
+              Read the case study
+              <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+            </span>
           </div>
-        </button>
-      </article>`
-    )
+        </a>
+      </article>`;
+    })
     .join('');
 
-  grid.querySelectorAll('[data-project-id]').forEach((btn) => {
-    btn.addEventListener('click', () => openProjectDetails(btn.dataset.projectId));
+  grid.querySelectorAll('[data-project-id]').forEach((el) => {
+    el.addEventListener('click', (event) => {
+      event.preventDefault();
+      openProjectDetails(el.dataset.projectId);
+    });
   });
 }
 
@@ -102,13 +143,47 @@ export function openProjectDetails(id) {
 
   lastFocusedElement = document.activeElement;
   const page = document.getElementById('project-details-page');
+  const dir = project.lang === 'ar' ? 'rtl' : 'ltr';
 
-  document.getElementById('project-title').textContent = project.title;
-  document.getElementById('project-role').textContent = project.role;
-  document.getElementById('project-desc').textContent = project.description;
-  document.getElementById('project-challenges').textContent = project.challenges;
+  const title = document.getElementById('project-title');
+  title.textContent = project.title;
+  title.setAttribute('lang', project.lang || 'en');
+  title.setAttribute('dir', dir);
+
+  const role = document.getElementById('project-role');
+  role.textContent = project.role;
+  role.setAttribute('lang', project.lang || 'en');
+  role.setAttribute('dir', dir);
+
+  const desc = document.getElementById('project-desc');
+  desc.textContent = project.description;
+  desc.setAttribute('lang', project.lang || 'en');
+  desc.setAttribute('dir', dir);
+
+  const challenges = document.getElementById('project-challenges');
+  challenges.textContent = project.challenges;
+  challenges.setAttribute('lang', project.lang || 'en');
+  challenges.setAttribute('dir', dir);
+
   document.getElementById('project-link').href = project.link;
-  document.getElementById('project-github').href = project.github;
+
+  const github = document.getElementById('project-github');
+  const frontend = document.getElementById('project-frontend');
+  const caseStudy = document.getElementById('project-case-study');
+
+  // Inline display (not a class) because these links are flex containers.
+  github.style.display = project.github ? 'flex' : 'none';
+  if (project.github) github.href = project.github;
+
+  if (frontend) {
+    frontend.style.display = project.githubFrontend ? 'flex' : 'none';
+    if (project.githubFrontend) frontend.href = project.githubFrontend;
+  }
+
+  if (caseStudy) {
+    caseStudy.style.display = project.caseStudy ? 'inline-flex' : 'none';
+    if (project.caseStudy) caseStudy.href = project.caseStudy;
+  }
 
   const mainImg = document.getElementById('main-view-img');
   mainImg.src = project.images[0];
@@ -119,7 +194,10 @@ export function openProjectDetails(id) {
     .join('');
 
   document.getElementById('project-features').innerHTML = project.features
-    .map((f) => `<li class="flex items-start gap-3 text-slate-700 text-sm"><i class="fa-solid fa-check text-red-600 mt-1" aria-hidden="true"></i><span>${f}</span></li>`)
+    .map(
+      (f) =>
+        `<li class="flex items-start gap-3 text-slate-700 text-sm" lang="${project.lang || 'en'}" dir="${dir}"><i class="fa-solid fa-check text-red-600 mt-1" aria-hidden="true"></i><span>${f}</span></li>`
+    )
     .join('');
 
   document.getElementById('thumbnails-container').innerHTML = project.images
@@ -158,7 +236,7 @@ function changeMainImg(src, el) {
 
 export function closeProjectDetails() {
   document.getElementById('project-details-page').classList.add('hidden');
-  document.body.style.overflow = 'auto';
+  document.body.style.overflow = '';
   if (lastFocusedElement) lastFocusedElement.focus();
 }
 

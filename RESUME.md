@@ -1,8 +1,8 @@
 # Mahmoud Amr
 
 Full Stack Developer (Angular & NestJS)
-Menoufia, Egypt | mahmoudamr2752003@email.com | +20 109 466 3471 (WhatsApp)
-GitHub: https://github.com/Ma7moud-02003 | LinkedIn: [ADD YOUR LINKEDIN URL]
+Menoufia, Egypt | mahmoudamr2752003@gmail.com | +20 109 466 3471 (WhatsApp)
+GitHub: https://github.com/Ma7moud-02003 | LinkedIn: https://www.linkedin.com/in/mahmoud-amr2003
 
 ---
 
@@ -33,6 +33,18 @@ Authorization (RBAC)
 ---
 
 ## Projects
+
+**MoCourse — Arabic E-Learning Platform** | Solo full-stack build
+*NestJS, PostgreSQL, TypeORM, Angular, TypeScript, Tailwind CSS*
+- Built a complete course platform for Egyptian teachers and students: courses made of
+  sections and lessons, timed exams with automatic grading and a reusable question bank,
+  verifiable certificates, and a subscription flow based on bank-transfer receipts that the
+  teacher approves
+- Designed the PostgreSQL schema and the NestJS REST API with JWT authentication and
+  role-based guards for four roles (student, teacher, assistant, admin)
+- Built the Angular front end right to left in Egyptian Arabic, 77 routes, one folder per role
+- GitHub: https://github.com/Ma7moud-02003/MoCourse | Front end: https://github.com/Ma7moud-02003/MoCourse-Frontend
+- Live: https://mocourse-frontend.pages.dev
 
 **FixIt — Handyman Booking Platform** | Graduation Project
 *Angular, TypeScript, Tailwind CSS, RxJS, Firebase*
@@ -91,10 +103,7 @@ Faculty of Science, Menoufia University | 2022 – 2026
   the only role documented in your portfolio source. Add any freelance
   clients, paid projects, or additional internships you have — I didn't
   invent any to keep this ATS-safe and honest.
-- If you have a specific NestJS/PostgreSQL project (even a small one) that
-  isn't in the current portfolio, add it under Projects — right now your
-  three shown projects are Angular + Firebase only, so the backend skills
-  listed above aren't yet backed by a visible project link. A recruiter
-  may ask about this in an interview, so be ready to speak to where you've
-  applied NestJS/PostgreSQL even if it's coursework or a personal sandbox
-  project not yet deployed.
+- MoCourse is now the project that backs the backend skills above, so keep it
+  first in the list when you send this out. Be ready to talk through the
+  transfer-approval flow and the role guards — that is what an interviewer
+  will ask about first.
